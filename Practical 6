@@ -1,3 +1,120 @@
+#Q1
+
+matrix = [[10, 20, 30], [40, 50, 60], [70, 80, 90]]
+
+#Entire Matrix
+print("Matrix: ")
+for row in matrix:
+   print(row)
+
+#First row
+print("\nFirst Row: ", matrix[0])
+
+#Element at (2, 3)
+print("Element at (2, 3): ", matrix[1][2])
+
+#Q2
+
+matrix = [[1, 2,  3], [4, 5, 6], [7, 8, 9]]
+
+print(matrix)
+
+print("Row-wise Traversal")
+for row in matrix:
+    for item in row:
+        print(item, end = " ")
+    print()
+print("\nColumn-wise Traversal")
+for i in range(len(matrix[0])):
+    for j in range(len(matrix)):
+        print(matrix[j][i], end = " ")
+    print()
+
+#Q3
+
+rows = int(input("Enter rows: "))
+cols = int(input("Enter cols: "))
+
+matrix = []
+
+print("Enter Matrix Elements: ")
+for i in range(rows):
+  row.append(int(input()))
+matrix.append(row)
+
+#Sum of rows
+print("\nSum of rows")
+for row in matrix:
+  print(sum(row))
+
+#Sum of cols
+print("\nSum of cols")
+for j in range(cols):
+  total = 0
+  for in in range(rows):
+    total += matrix[i][j]
+  print(total)
+
+#Q4
+
+rows = 2
+cols = 2
+
+A = [[1, 2], [3, 4]]
+B = [[5, 6], [7, 8]]
+
+C = []
+
+for i in range(cols):
+  row = []
+  for j in range(cols):
+    row.append(A[i][j] + B[i][j])
+  C.append(row)
+
+print("Result Matrix")
+for row in C:
+  print(row)
+
+#Q5
+
+matrix = [[1, 2, 3], [4, 5, 6]]
+
+tanspose = []
+
+for i in range(len(matrix[0])):
+  row = []
+  for j in range(len(matrix)):
+    row.append(matrix[j][i])
+  transpose.append(row)
+
+print("Original Matrix")
+for row in matrix:
+  print(row)
+
+print("\Transpose Matrix")
+for row in transpose:
+  print(row)
+
+#Q6
+
+import numpy as np
+
+a = np.array([1, 2 3])
+b = np.zeros([2, 3])
+c = np.ones([3, 2])
+
+print("Array")
+print(a)
+
+print("\nZeros")
+print(b)
+
+print("\nOnes")
+print(c)
+
+print("\nShape: ", a.shape)M
+print("Data Type: ", a.dtype)
+
 #Question 9
 
 import numpy as np
