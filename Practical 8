@@ -1,0 +1,15 @@
+#Q6
+student = {"Name": "Rahul", "Age": 20, "Marks": 85}
+# Accessing existing keys using get()
+print("Name: ", student.get("Name"))
+print("Age: ", student.get("Age"))
+print("Marks: ", student.get("Marks"))
+# Accessing a non-existent key using get()
+print("\nAccessing non-existent key using get():")
+print(student.get("City")) # Returns None
+print(student.get("City", "Not Found")) # Returns default value
+# Comparing with direct indexing
+print("\Using direct indexing:")
+print(student["Name"]) # Works
+#Uncomment the line below to see the error
+print(student["City"]) # Raises KeyError
